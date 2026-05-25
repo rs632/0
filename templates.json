@@ -1,0 +1,8 @@
+[
+  {
+    "id": "tpl-001",
+    "name": "番茄钟",
+    "description": "25分钟专注 + 5分钟休息循环计时器",
+    "code": "function init() { document.body.innerHTML = '<div style=\"text-align:center;padding:40px\"><h1>番茄钟</h1><h2 id=\"timer\" style=\"font-size:60px\">25:00</h2><button id=\"start\">开始</button></div>'; var timer, sec=1500; document.getElementById('start').onclick=function(){ if(timer)return; timer=setInterval(function(){ sec--; var m=Math.floor(sec/60),s=sec%60; document.getElementById('timer').textContent=m+':'+(s<10?'0':'')+s; if(sec<=0){clearInterval(timer);alert('时间到！');} },1000); }; } init();"
+  }
+]
